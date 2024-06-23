@@ -1,4 +1,4 @@
-## 功能說明<br>
+# 功能說明<br>
 <資料庫文字轉換與存儲><br>
 我們的工作分為兩個部分。首先，使用 gTTs.py 將資料庫中的文字（ex.一週的進度）轉換成 MP4 檔案。接著，利用 post_audio.py 將這些 MP4 檔案傳送到 whisper_server.py，將 MP4 轉換成 TXT 檔案，並將這些 TXT 檔案存放到 Docs 資料夾中。<br>
 
