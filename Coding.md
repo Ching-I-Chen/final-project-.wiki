@@ -11,3 +11,5 @@
 
 <遠程連線與文字回傳><br>
 除了運行 AmebaPro2_Whisper_LlamaIndex_RAG_server，電腦還需要運行 ngrok 來確保網址運行成功，以確保文字能夠順利回傳到 amb82 的 TFTLCD 上。這樣一來，整個流程才能順利進行並確保所有數據的正確傳遞。<br>
+![image](https://github.com/Ching-I-Chen/final-project-/assets/162585440/8dd1ce3b-2178-4fb3-acd8-aced8282b0e5)
+
