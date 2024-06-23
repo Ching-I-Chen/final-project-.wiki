@@ -12,7 +12,7 @@
 <遠程連線與文字回傳><br>
 除了運行 AmebaPro2_Whisper_LlamaIndex_RAG_server，電腦還需要運行 ngrok 來確保網址運行成功，以確保文字能夠順利回傳到 amb82 的 TFTLCD 上。這樣一來，整個流程才能順利進行並確保所有數據的正確傳遞。<br>
 
-##功能說明
+###功能說明<br>
 <資料庫文字轉換與存儲><br>
 我們的工作分為兩個部分。首先，使用 gTTs.py 將資料庫中的文字（ex.一週的進度）轉換成 MP4 檔案。接著，利用 post_audio.py 將這些 MP4 檔案傳送到 whisper_server.py，將 MP4 轉換成 TXT 檔案，並將這些 TXT 檔案存放到 Docs 資料夾中。<br>
 
